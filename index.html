@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Undangi — undangan digital untuk momen istimewa.">
+  <title>Undangi — Undangan Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Lora:ital@0;1&family=Dancing+Script:wght@600&family=Marcellus&family=Cinzel:wght@500;700&family=Pinyon+Script&family=Italiana&family=Parisienne&family=Allura&family=Montserrat:wght@300;500&family=Amiri:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <nav class="top">
+      <span class="logo">Undangi<i>.</i></span>
+      <div>
+        <a class="btn g s" href="#template">Template</a>
+        <a class="btn g s" href="#cara-kerja">Cara Kerja</a>
+        <a class="btn g s" href="#paket">Harga Pro</a>
+        <button class="btn g s" id="themeToggle" type="button" aria-label="Ganti tema">◐</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div>
+        <span style="color:var(--ac);letter-spacing:.25rem;font-size:.8rem">UNDANGAN DIGITAL PREMIUM</span>
+        <h1>Rayakan momen <em>istimewa</em> dengan undangan yang tak terlupakan</h1>
+        <p>Buat, edit, dan bagikan undangan pernikahan, khitanan, aqiqah, ulang tahun, wisuda, dan acara lainnya — lengkap dengan nama tamu otomatis, RSVP, countdown, dan musik.</p>
+        <a class="btn" href="#template">Mulai Membuat ✦</a>
+        <a class="btn g" href="#template">Lihat Demo</a>
+        <a class="btn g" href="#paket">👑 Harga Pro</a>
+      </div>
+      <div class="stack" aria-label="Contoh desain undangan">
+        <div class="ph"><div style="background:linear-gradient(160deg,#2b1d0a,#6b4a14 55%,#8a6b33);color:#fff3d6"><small>THE WEDDING OF</small><h2 style="font-family:'Playfair Display';font-size:1.7rem">Rizky &amp; Aisyah</h2><span style="font-size:1.4rem">❖ ❖ ❖</span><small>12 Desember 2026</small></div></div>
+        <div class="ph"><div style="background:linear-gradient(160deg,#5a1f35,#aa536a 60%,#89686f);color:#fff0f3"><small>THE WEDDING OF</small><h2 style="font-family:'Cormorant Garamond';font-size:1.7rem">Rizky &amp; Aisyah</h2><span style="font-size:1.4rem">✿ ✿ ✿</span><small>12 Desember 2026</small></div></div>
+        <div class="ph"><div style="background:linear-gradient(160deg,#0b2f3a,#2a8090 60%,#59797d);color:#eefcff"><small>THE WEDDING OF</small><h2 style="font-family:'Marcellus';font-size:1.7rem">Rizky &amp; Aisyah</h2><span style="font-size:1.4rem">❋ ❋ ❋</span><small>12 Desember 2026</small></div></div>
+      </div>
+    </header>
+
+    <section class="wrap" id="template">
+      <h2 class="t">Pilih Acara &amp; Template</h2>
+      <p class="sub">Pilih desain yang sesuai dengan acaramu. Setiap template memiliki tampilan yang dapat disesuaikan.</p>
+      <div class="cats" id="categories">
+        <div class="cat on" data-category="all"><b>✨</b>Semua Acara</div>
+        <div class="cat" data-category="wedding"><b>💍</b>Pernikahan</div>
+        <div class="cat" data-category="khitan"><b>🌙</b>Khitanan</div>
+        <div class="cat" data-category="lahir"><b>👶</b>Kelahiran Bayi</div>
+        <div class="cat" data-category="ultah"><b>🎂</b>Ulang Tahun</div>
+        <div class="cat" data-category="wisuda"><b>🎓</b>Wisuda</div>
+        <div class="cat" data-category="aqiqah"><b>🐑</b>Aqiqah</div>
+        <div class="cat" data-category="lain"><b>✨</b>Acara Lain</div>
+      </div>
+      <br><br>
+      <div class="sec-f" id="filters">
+        <button class="on" data-filter="all">Semua</button>
+        <button data-filter="free">Gratis</button>
+        <button data-filter="pro">👑 Pro</button>
+        <small>Template pilihan · klik untuk melihat tampilan</small>
+      </div>
+      <div class="gal2" id="gallery">
+        <article class="gc2" data-category="wedding" data-tier="free">
+          <div class="phn"><div class="scr" style="background:linear-gradient(160deg,#2b1d0a,#6b4a14 55%,#8a6b33);color:#fff3d6"><small class="ld">The Wedding of</small><h3 style="font-family:'Playfair Display',serif">Shandika &amp; Rakha</h3><span class="od">❖ ❖ ❖</span><span class="dt">12 · 12 · 2026</span><i class="bt">Buka Undangan</i></div></div>
+          <b class="nm">Royal Gold</b><button class="dm" type="button">👁 Lihat Demo</button><div class="mt"><span class="bd2 f">Gratis</span><span>Pernikahan</span></div><button class="btn g s use" type="button">Pakai Template</button>
+        </article>
+        <article class="gc2" data-category="wedding" data-tier="pro">
+          <div class="phn"><div class="scr" style="background:linear-gradient(160deg,#1f3320,#4d6b44 60%,#66755d);color:#f1f7e8"><small class="ld">The Wedding of</small><h3 style="font-family:'Cormorant Garamond',serif">Haruto &amp; Gita</h3><span class="od">❦ ❦ ❦</span><span class="dt">Sabtu, 20 Feb 2027</span><i class="bt">Buka Undangan</i></div></div>
+          <b class="nm">Sage Garden</b><button class="dm" type="button">👁 Lihat Demo</button><div class="mt"><span class="bd2 p">👑 Pro</span><span>Pernikahan</span></div><button class="btn g s use" type="button">Pakai Template</button>
+        </article>
+        <article class="gc2" data-category="wedding" data-tier="free">
+          <div class="phn"><div class="scr" style="background:linear-gradient(160deg,#5a1f35,#aa536a 60%,#89686f);color:#fff0f3"><small class="ld">The Wedding of</small><h3 style="font-family:'Playfair Display',serif">Siyoon &amp; Putri</h3><span class="od">✿ ✿ ✿</span><span class="dt">05 · 06 · 2027</span><i class="bt">Buka Undangan</i></div></div>
+          <b class="nm">Rose Blush</b><button class="dm" type="button">👁 Lihat Demo</button><div class="mt"><span class="bd2 f">Gratis</span><span>Pernikahan</span></div><button class="btn g s use" type="button">Pakai Template</button>
+        </article>
+        <article class="gc2" data-category="khitan" data-tier="free">
+          <div class="phn"><div class="scr" style="background:linear-gradient(160deg,#0f1830,#16223f 60%,#3a4f8f);color:#f1e7c8"><small class="ld">Khitanan</small><h3 style="font-family:'Marcellus',serif">Muhammad Khalif</h3><span class="od">✦ ✦ ✦</span><span class="dt">14 · 03 · 2027</span><i class="bt">Buka Undangan</i></div></div>
+          <b class="nm">Midnight Navy</b><button class="dm" type="button">👁 Lihat Demo</button><div class="mt"><span class="bd2 f">Gratis</span><span>Khitanan</span></div><button class="btn g s use" type="button">Pakai Template</button>
+        </article>
+        <article class="gc2" data-category="ultah" data-tier="pro">
+          <div class="phn"><div class="scr" style="background:linear-gradient(160deg,#4a1f10,#b5573a 60%,#8c644c);color:#fff1e4"><small class="ld">Birthday Party</small><h3 style="font-family:'Lora',serif">Kayla Sweet 17</h3><span class="od">✺ ✺ ✺</span><span class="dt">24 · 04 · 2027</span><i class="bt">Buka Undangan</i></div></div>
+          <b class="nm">Terracotta</b><button class="dm" type="button">👁 Lihat Demo</button><div class="mt"><span class="bd2 p">👑 Pro</span><span>Ulang Tahun</span></div><button class="btn g s use" type="button">Pakai Template</button>
+        </article>
+        <article class="gc2" data-category="wisuda" data-tier="free">
+          <div class="phn"><div class="scr" style="background:linear-gradient(160deg,#2a1b52,#8164bb 60%,#716880);color:#f6f0ff"><small class="ld">Graduation Day</small><h3 style="font-family:'Cormorant Garamond',serif">Dewi Anggraini</h3><span class="od">❀ ❀ ❀</span><span class="dt">20 · 02 · 2027</span><i class="bt">Buka Undangan</i></div></div>
+          <b class="nm">Lavender Dream</b><button class="dm" type="button">👁 Lihat Demo</button><div class="mt"><span class="bd2 f">Gratis</span><span>Wisuda</span></div><button class="btn g s use" type="button">Pakai Template</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" id="cara-kerja">
+      <h2 class="t">Buat Undangan dengan Mudah</h2>
+      <p class="sub">Pilih template, sesuaikan detail acara, lalu bagikan undangan kepada tamu.</p>
+      <div class="gal2">
+        <div class="gc2"><b class="nm">1. Pilih Template</b><p>Pilih desain yang sesuai dengan tema acaramu.</p></div>
+        <div class="gc2"><b class="nm">2. Sesuaikan Undangan</b><p>Atur informasi acara dan tampilan undangan.</p></div>
+        <div class="gc2"><b class="nm">3. Bagikan ke Tamu</b><p>Bagikan tautan undangan secara praktis.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="paket">
+      <h2 class="t">Pilih Paket Pro yang Pas untuk Acaramu</h2>
+      <p class="sub">Nikmati pilihan fitur tambahan untuk membuat undangan semakin istimewa.</p>
+      <div class="gal2">
+        <div class="gc2"><b class="nm">Paket Gratis</b><p>Cocok untuk mencoba dan membuat undangan sederhana.</p></div>
+        <div class="gc2"><b class="nm">Paket Pro</b><p>Akses lebih banyak pilihan desain dan fitur premium.</p></div>
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
